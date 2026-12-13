@@ -6,20 +6,61 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a3a1a"
     },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "BiteWise needs camera access to scan food product barcodes."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/logo.png",
+          "color": "#1a3a1a",
+          "sounds": []
+        }
+      ],
+      "@react-native-google-signin/google-signin",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-8039624306902735~5213449178",
+          "iosAppId": "ca-app-pub-3940256099942544~1458002511"
+        }
+      ]
+    ],
     "android": {
+      "googleServicesFile": "./google-services.json",
+      "softwareKeyboardLayoutMode": "pan",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a3a1a"
       },
-      "predictiveBackGestureEnabled": false
+      "package": "com.tauxhd.BiteWise",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tauxhd.bitewise",
+      "infoPlist": {
+        "NSCameraUsageDescription": "BiteWise needs camera access to scan food product barcodes."
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "720e2d90-31d6-4996-bfa6-f06eed020255"
+      }
     }
   }
 }

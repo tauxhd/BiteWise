@@ -39,3 +39,12 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+.env
+.env.local
+.env.production
+.expo/
+dist/
+# local Supabase CLI state and Firebase config (written by CI from a secret)
+supabase/.temp/
+google-services.json
